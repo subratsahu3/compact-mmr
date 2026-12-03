@@ -1,5 +1,8 @@
 # CompactMMR: Append-Only Merkle Mountain Range Ledger
 
+**Live Interactive Web App:** [https://subratsahu3.github.io/compact-mmr/](https://subratsahu3.github.io/compact-mmr/)
+
+
 A zero-dependency cryptographic ledger based on Merkle Mountain Ranges (MMR) for immutable audit trails and verifiable inclusion proofs.
 
 ## Features
