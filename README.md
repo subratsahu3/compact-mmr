@@ -1,5 +1,7 @@
 # CompactMMR: Append-Only Merkle Mountain Range Ledger
 
+[![CI](https://github.com/subratsahu3/compact-mmr/actions/workflows/ci.yml/badge.svg)](https://github.com/subratsahu3/compact-mmr/actions/workflows/ci.yml)
+
 **Live Interactive Web App:** [https://subratsahu3.github.io/compact-mmr/](https://subratsahu3.github.io/compact-mmr/)
 
 
